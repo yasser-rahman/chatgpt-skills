@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Catalog"
+  short_description: "Build a data catalog workbook from a data file"
+  default_prompt: "Create a data catalog for the attached file."

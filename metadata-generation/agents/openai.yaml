@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metadata Generation"
+  short_description: "Profile a dataset and classify its columns"
+  default_prompt: "Generate metadata for the attached dataset."
